@@ -1,0 +1,7 @@
+# Divisão
+print(12 / 3)
+# >>> 4.0
+
+# divisão inteira 
+print (12 // 3)
+# >>> 6

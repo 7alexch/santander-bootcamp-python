@@ -1,0 +1,11 @@
+print(1 + 20)
+print(1.5 + 0.5)
+print(True)
+print(False)
+print("Tipos de dados.")
+
+int()
+float()
+bool()
+bool()
+str()
