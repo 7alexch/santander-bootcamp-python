@@ -2,6 +2,34 @@
 print(12 / 3)
 # >>> 4.0
 
-# divisão inteira 
+# Divisão inteira 
 print (12 // 3)
-# >>> 6
+# >>> 4
+
+# Módulo
+print(10 % 3)
+# >>> 1
+
+# Exponeciação
+print (2 ** 3)
+# >>> 8
+
+
+print (10 - 5 * 2)
+# >>> 0
+
+print ((10 - 5) * 2)
+# >>> 10
+
+print (10 ** 2 * 2)
+# >>> 200
+
+print (10 ** (2 * 2))
+# >>> 10000
+
+print(10 / 2 * 4)
+# >>> 20.0
+
+print(10 // 2 * 4)
+# >>> 20
+
